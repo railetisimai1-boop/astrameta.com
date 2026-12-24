@@ -43,6 +43,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://astra-meta.com/ai-automation/"/>
   </url>
   <url>
+    <loc>https://astra-meta.com/quotation-template/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astra-meta.com/quotation-template/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://astra-meta.com/tr/teklif-formu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astra-meta.com/quotation-template/"/>
+  </url>
+  <url>
+    <loc>https://astra-meta.com/tr/teklif-formu/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astra-meta.com/quotation-template/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://astra-meta.com/tr/teklif-formu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astra-meta.com/quotation-template/"/>
+  </url>
+  <url>
     <loc>https://astra-meta.com/ai-seo/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://astra-meta.com/ai-seo/"/>

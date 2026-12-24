@@ -17,7 +17,8 @@
 <meta property="og:url" content="https://astra-meta.com/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="tr_TR">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://astra-meta.com/#org","name":"astra-meta LLC","alternateName":"astra-meta","url":"https://astra-meta.com/","logo":"https://astra-meta.com/logo.jpg","email":"aydin@astra-meta.com","address":{"@type":"PostalAddress","streetAddress":"169 Madison Ave STE 11534 Unit 180","addressLocality":"New York","addressRegion":"NY","postalCode":"10016","addressCountry":"US"},"sameAs":["https://instagram.com/astrametamedia"]},{"@type":"WebSite","@id":"https://astra-meta.com/#site","url":"https://astra-meta.com/","name":"astra-meta","publisher":{"@id":"https://astra-meta.com/#org"},"inLanguage":["en","tr"]},{"@type":"WebPage","@id":"https://astra-meta.com/#sayfa","url":"https://astra-meta.com/","name":"AI Lead Generation for B2B Companies | astra-meta","description":"B2B lead generation in one system: a website people find on Google, Google and Meta ads, and AI email outreach. You join the meeting. First call is free.","inLanguage":"en","isPartOf":{"@id":"https://astra-meta.com/#site"},"about":{"@id":"https://astra-meta.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://astra-meta.com/#org","name":"astra-meta LLC","alternateName":"astra-meta","url":"https://astra-meta.com/","logo":"https://astra-meta.com/logo.jpg","email":"aydin@astra-meta.com","address":{"@type":"PostalAddress","streetAddress":"169 Madison Ave STE 11534 Unit 180","addressLocality":"New York","addressRegion":"NY","postalCode":"10016","addressCountry":"US"},"sameAs":["https://instagram.com/astrametamedia"],"founder":{"@type":"Person","name":"Ramazan Aydın","sameAs":["https://www.linkedin.com/in/railetisim1/"]}},{"@type":"WebSite","@id":"https://astra-meta.com/#site","url":"https://astra-meta.com/","name":"astra-meta","publisher":{"@id":"https://astra-meta.com/#org"},"inLanguage":["en","tr"]},{"@type":"WebPage","@id":"https://astra-meta.com/#sayfa","url":"https://astra-meta.com/","name":"AI Lead Generation for B2B Companies | astra-meta","description":"B2B lead generation in one system: a website people find on Google, Google and Meta ads, and AI email outreach. You join the meeting. First call is free.","inLanguage":"en","isPartOf":{"@id":"https://astra-meta.com/#site"},"about":{"@id":"https://astra-meta.com/#org"}}]}</script>
+<script src="/olcum.js?v=b5c03d8f" defer></script>
 <!-- seo:son -->
 
 <!-- ════════════════════════════════════════════════════════════════
@@ -848,6 +849,7 @@
         <a href="mailto:aydin@astra-meta.com">aydin@astra-meta.com</a>
         <a href="mailto:info@astra-meta.com">info@astra-meta.com</a>
         <a href="https://instagram.com/astrametamedia" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/railetisim1/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
       <div class="fcol">
         <span class="mono" data-i18n="foot.legal">Legal</span>
@@ -1554,7 +1556,7 @@ form.addEventListener('submit',async e=>{
   try{
     const res=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
     const data=await res.json();
-    if(data.success){form.reset();note.textContent=d["form.success"];note.style.color='#36e08a';label.textContent=d["form.sent"];}
+    if(data.success){if(window.olcum)window.olcum('generate_lead');form.reset();note.textContent=d["form.success"];note.style.color='#36e08a';label.textContent=d["form.sent"];}
     else throw new Error(data.message||'error');
   }catch(err){note.textContent=d["form.error"];note.style.color='#ff6b6b';label.textContent=original;btn.disabled=false;}
 });

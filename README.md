@@ -24,6 +24,9 @@ sistemi: organik web sitesi + Google/Meta reklam + yapay zekâ mail) → 03 Fark
 - `tr/` — Türkçe sayfalar (2026-12-24): `/tr/`, `/tr/hizmetler/`, `/tr/ai-otomasyon/`. ÜRETİLİR, elle düzenlenmez: İngilizce sayfadaki
   HTML ve `I18N` sözlüğü düzenlenir, sonra depo dışındaki `ASTRA-META/seo/araclar/seo_uygula.mjs` koşar (başlık, açıklama, hreflang, şema ve
   `sitemap.xml` de oradan yazılır). Dil düğmesi öteki dilin adresine gider.
+- `proforma-invoice/` ve `tr/proforma-fatura/` — proforma rehberi (2026-12-24), 4 indirilebilir dosyayla (Excel ve Word, TR ve EN). ÜRETİLİR:
+  metin `ASTRA-META/seo/icerik/proforma.*.html`, Excel ve Word `ASTRA-META/seo/araclar/sablon_uret.py`; sayfayı yine `seo_uygula.mjs` kurar.
+- `google9a1aec62b0fa20f1.html` — Google Search Console sahiplik dosyası, SİLİNMEZ (silinirse erişim düşer)
 - `nginx.conf` — www ve `index.html` yönlendirmeleri, 404 sayfası; Dockerfile kurulumda `nginx -t` ile sınar. `404.html` — bulunamayan sayfa
 - `uk/` — eski UK landing page 2026-10-13'te kaldırıldı, `uk/index.html` sadece ana sayfaya yönlendirir
 - `pay/` — ayrı ödeme servisi (Coolify'da ayrı app)

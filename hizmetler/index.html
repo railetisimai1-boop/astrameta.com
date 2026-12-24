@@ -156,6 +156,9 @@
   .btn-primary{background:var(--grad);color:#08080c;box-shadow:0 10px 30px -10px rgba(237,58,162,.5)}
   .btn-primary:hover{box-shadow:0 18px 44px -12px rgba(237,58,162,.7)}
   .btn-primary:active{transform:scale(.98)}
+  .svc-intro .pf-guide{margin-top:16px;font-size:15px}
+  .pf-guide a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;transition:color .25s}
+  .pf-guide a:hover{color:var(--cyan)}
   .btn-ghost{border:1px solid var(--line-2);color:var(--text)}
   .btn-ghost:hover{border-color:var(--text)}
   .btn .arr{display:inline-block;transition:transform .3s var(--ease-out)}
@@ -690,6 +693,7 @@
           <a class="btn btn-primary" data-demo href="https://demo.astra-meta.com/" target="_blank" rel="noopener"><span data-i18n="pf.demo">Try the demo</span><span class="arr">→</span></a>
           <span class="pf-try-note" data-i18n="pf.demoNote">Runs on sample data. No sign up. Three demos inside: website quotes, a dealer portal connected to a real ERP, and the proforma desk.</span>
         </div>
+        <p class="pf-guide"><a href="/proforma-invoice/" data-i18n="pf.guide">Proforma invoice guide with a free Excel template</a></p>
       </div>
     </div>
     <div class="pf-stages rv">
@@ -1115,7 +1119,7 @@ const I18N={
     "pf.g4":"Ödeme takibi, muhasebe ve stok kaydı da eklenebilir","pf.b4":"Eskiden: aynı veri üç yere elle",
     "pf.g5":"Çok dilli, çok para birimli","pf.b5":"EN · DE · FR · USD · EUR · TRY",
     "pf.you":"Sen onaylamadan hiçbir proforma gitmez.","pf.cta":"Proforma akışını konuşalım",
-    "pf.demo":"Demoyu dene","pf.demoNote":"Örnek verilerle çalışır, kayıt istemez. İçinde üç demo var: web sitesinden teklif, gerçek bir ERP'ye bağlı bayi portalı ve proforma masası.","sv.demo":"Demoları dene",
+    "pf.guide":"Proforma fatura rehberi ve ücretsiz Excel örneği","pf.demo":"Demoyu dene","pf.demoNote":"Örnek verilerle çalışır, kayıt istemez. İçinde üç demo var: web sitesinden teklif, gerçek bir ERP'ye bağlı bayi portalı ve proforma masası.","sv.demo":"Demoları dene",
     "mg.num":"03 — Mağaza otomasyonu","mg.tag":"Amazon ve Shopify",
     "mg.h2":"Ürünü sistem bulur, mağazayı sistem yönetir.",
     "mg.p":"Kendi Amazon ve Shopify mağazalarımızı her gün yöneten sistemi senin mağazana kuruyoruz: ürün bulma, eleme, listeleme, fiyat ve stok takibi, reklam. Para çıkan her adım senin onayınla. Canlı sistemden gerçek sipariş ekranları ayrı sayfada.",
@@ -1259,7 +1263,7 @@ const I18N={
     "pf.g4":"Payment follow-up, accounting and stock entries can be added","pf.b4":"Before: the same data typed in three places",
     "pf.g5":"Multi-language, multi-currency","pf.b5":"EN · DE · FR · USD · EUR · TRY",
     "pf.you":"No proforma goes out until you approve it.","pf.cta":"Talk about your proforma flow",
-    "pf.demo":"Try the demo","pf.demoNote":"Runs on sample data. No sign up. Three demos inside: website quotes, a dealer portal connected to a real ERP, and the proforma desk.","sv.demo":"Try the demos",
+    "pf.guide":"Proforma invoice guide with a free Excel template","pf.demo":"Try the demo","pf.demoNote":"Runs on sample data. No sign up. Three demos inside: website quotes, a dealer portal connected to a real ERP, and the proforma desk.","sv.demo":"Try the demos",
     "mg.num":"03 — Store automation","mg.tag":"Amazon & Shopify",
     "mg.h2":"The system finds the product. The system runs the store.",
     "mg.p":"The system that runs our own Amazon and Shopify stores every day, built for yours: product research, risk checks, listings, price and stock, ads. Every step that spends money waits for your approval. Real order screens from the live system are on their own page.",
@@ -1352,7 +1356,7 @@ function observeAll(){ $$('.rv,.split,.ch-head').forEach(el=>{ if(!el.classList.
 
 /* Türkçe sayfaların kendi adresi var (/tr/...). Dil düğmesi öteki dilin adresine gider (adres hreflang etiketinden);
    bu adres Türkçe gösterilirken iç bağlantılar da Türkçe adreslere döner. tr/ klasörünü seo_uygula.mjs üretir. */
-const TR_YOL={"/":"/tr/","/hizmetler/":"/tr/hizmetler/","/ai-automation/":"/tr/ai-otomasyon/"};
+const TR_YOL={"/":"/tr/","/hizmetler/":"/tr/hizmetler/","/ai-automation/":"/tr/ai-otomasyon/","/proforma-invoice/":"/tr/proforma-fatura/"};
 function dilLinkleri(lang){
   $$('a[href^="/"]').forEach(a=>{
     const en=a.dataset.enHref||(a.dataset.enHref=a.getAttribute('href')),i=en.indexOf('#'),yol=i<0?en:en.slice(0,i);

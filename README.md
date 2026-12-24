@@ -26,6 +26,8 @@ sistemi: organik web sitesi + Google/Meta reklam + yapay zekâ mail) → 03 Fark
   `sitemap.xml` de oradan yazılır). Dil düğmesi öteki dilin adresine gider.
 - `ai-seo/` ve `tr/ai-seo/` — AI SEO hizmet sayfası (2026-12-24). ÜRETİLİR: metin `ASTRA-META/seo/icerik/aiseo.*.html`. Hizmetler'deki `#ai-seo` bölümünden bağlanır;
   ölçüm rakamları (104/12, 109/5) iki yerde de var, biri değişirse öteki de değişir.
+- `quotation-template/` ve `tr/teklif-formu/` — teklif formu rehberi (2026-12-24), 4 indirilebilir dosyayla (Excel ve Word, TR ve EN). ÜRETİLİR:
+  metin `ASTRA-META/seo/icerik/teklif.*.html`, dosyalar yine `sablon_uret.py`. Hizmetler'deki "Siteden teklif" aşamasından bağlanır.
 - `proforma-invoice/` ve `tr/proforma-fatura/` — proforma rehberi (2026-12-24), 4 indirilebilir dosyayla (Excel ve Word, TR ve EN). ÜRETİLİR:
   metin `ASTRA-META/seo/icerik/proforma.*.html`, Excel ve Word `ASTRA-META/seo/araclar/sablon_uret.py`; sayfayı yine `seo_uygula.mjs` kurar.
 - `olcum.js` — ziyaret ölçümü (Google Analytics 4) ve çerez izni şeridi (2026-12-24). Bütün sayfalarda; etiketi `seo_uygula.mjs` koyar. İzin verilmeden Google'a istek gitmez.

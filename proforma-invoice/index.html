@@ -307,7 +307,7 @@
   .g-alan{margin-top:18px;counter-reset:a}
   .g-alan li{counter-increment:a;position:relative;padding:11px 0 11px 42px;border-top:1px solid var(--line);transition:background .2s}
   .g-alan li::before{content:counter(a);position:absolute;left:4px;top:13px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;
-    background:#b81d77;color:#fff;font:700 12px/1 var(--fb)}
+    background:var(--mk,#b81d77);color:#fff;font:700 12px/1 var(--fb)}
   .g-alan li.on{background:rgba(255,255,255,.05)}
 
   /* kâğıt */
@@ -331,9 +331,26 @@
   .k-sart{margin-top:14px;padding-top:12px;border-top:1px solid #dcdce4;display:grid;gap:6px}
   .k-sart div{justify-content:flex-start}
   .k-sart dt{flex:0 0 94px}
-  .mk{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#b81d77;color:#fff;font:700 10px/1 var(--fb);vertical-align:1px;transition:transform .2s var(--ease-out),background .2s}
+  .mk{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--mk,#b81d77);color:#fff;font:700 10px/1 var(--fb);vertical-align:1px;transition:transform .2s var(--ease-out),background .2s}
   .mk.on{transform:scale(1.45);background:#0b647a}
   .g-belge figcaption{font-size:13px;color:var(--muted);margin-top:12px}
+
+  /* AI SEO: örnek konuşma */
+  .yesil{--mk:#0d7a53}
+  .sohbet{background:#101316;border:1px solid var(--line-2);border-radius:18px;padding:clamp(20px,2.3vw,32px);box-shadow:0 50px 90px -40px rgba(0,0,0,.9)}
+  .s-bas{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+  .s-bas svg{width:26px;height:26px;fill:#3fd08d}.s-yildiz{fill:#101316}
+  .s-soru{margin:22px 0 0 auto;width:fit-content;max-width:88%;background:#1d3b30;color:#f2f7f4;border-radius:18px 18px 4px 18px;padding:12px 16px;line-height:1.5}
+  .s-cevap{margin-top:22px;font-size:17px;line-height:1.75;color:#dcdde6}.s-cevap b{color:var(--text)}
+  .s-kaynak{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+  .s-kaynak ul{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .s-kaynak li{border:1px solid var(--line-2);border-radius:99px;padding:5px 12px;color:#c6c7d4}
+  .sohbet .mk{font-style:normal}
+  .g-tablo.g-sayi td,.g-tablo.g-sayi thead th+th{text-align:right;font-variant-numeric:tabular-nums}
+  .g-tablo.g-sayi td{font-size:20px;color:var(--text)}
+  .g-tablo.g-sayi tbody th{white-space:normal}
+  .g-govde .g-kaydir+p:not(.g-kaynak),.g-govde p+.g-kaydir{margin-top:20px}
+  .g-govde section[id]{scroll-margin-top:calc(var(--nav-h) + 10px)}
 
   /* gövde: başlık solda, içerik sağda */
   .g-govde section{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);column-gap:clamp(28px,5vw,92px);border-top:1px solid var(--line-2);padding:clamp(40px,4.6vw,68px) 0}
@@ -443,12 +460,12 @@
   <header class="g-hero">
     <nav class="g-yol" aria-label="Breadcrumb"><a href="/">astra-meta</a><span aria-hidden="true">/</span><a href="/hizmetler/">Services</a><span aria-hidden="true">/</span><span>Proforma invoice guide</span></nav>
     <h1>Proforma invoice: what it is and how to write one</h1>
-    <p class="g-lead">A proforma invoice is a quote laid out like an invoice. You send it before the sale, so the buyer can see what they are getting, at what price and on what terms. It does not replace the commercial invoice.</p>
+    <p class="g-lead">A proforma invoice is a quote that looks like an invoice. You send it before the sale so the buyer can check the goods, the price and the terms on one page. It does not replace the commercial invoice.</p>
     <div class="g-btns">
       <a class="btn g-ana" href="/proforma-invoice/proforma-invoice-template.xlsx" download>Download the Excel template</a>
       <a class="btn btn-ghost" href="/proforma-invoice/proforma-invoice-template.docx" download>Download the Word template</a>
     </div>
-    <p class="g-not">Free, no sign-up. The Excel file has a blank form, a filled-in sample and a packing list.</p>
+    <p class="g-not">Both files are free and you don’t need to sign up. The Excel file has a blank form, a filled-in sample and a packing list.</p>
   </header>
 
   <figure class="g-belge" aria-label="Filled-in proforma invoice sample">
@@ -486,30 +503,30 @@
   <div class="g-ilk">
     <section>
       <h2>What is a proforma invoice used for?</h2>
-      <p>It puts the price, quantity, delivery and payment terms in writing before anyone commits. The US International Trade Administration calls it <a href="https://www.trade.gov/pro-forma-invoice" target="_blank" rel="noopener">“a quote in an invoice format”</a> and says a buyer may need one to:</p>
+      <p>You agree on 240 pieces over the phone, and the warehouse hears 200. A proforma catches that early, because price, quantity, delivery and payment terms are in writing before anyone commits. The US International Trade Administration calls it <a href="https://www.trade.gov/pro-forma-invoice" target="_blank" rel="noopener">“a quote in an invoice format”</a> and says a buyer may need one to:</p>
       <ul>
         <li>apply for an import license,</li>
         <li>contract for pre-shipment inspection,</li>
         <li>open a letter of credit,</li>
         <li>arrange a transfer of hard currency.</li>
       </ul>
-      <p>It is also what the buyer’s finance team often asks for before it releases a deposit.</p>
+      <p>The buyer’s finance team may also ask for one before it pays a deposit.</p>
     </section>
     <section>
       <h2>What should a proforma invoice include?</h2>
       <p>The numbers point to the same fields on the sample.</p>
       <ol class="g-alan">
-        <li data-m="1"><strong>Title.</strong> Write “Proforma invoice” in full. “Invoice” on its own can be mistaken for a bill.</li>
-        <li data-m="2"><strong>Number and date.</strong> Give every proforma its own number. If you correct it and send it again, mark it as a new version.</li>
-        <li data-m="3"><strong>Validity date.</strong> The last day your price holds.</li>
+        <li data-m="1"><strong>Title.</strong> Write “Proforma invoice” in full. If it only says “Invoice”, someone may take it for a bill.</li>
+        <li data-m="2"><strong>Number and date.</strong> Give every proforma its own number. If you correct one and resend it, say it is a new version, or the buyer may approve the old one.</li>
+        <li data-m="3"><strong>Validity date.</strong> The last day you will hold the price.</li>
         <li data-m="4"><strong>Seller.</strong> Legal name, address, tax number, phone and email.</li>
         <li data-m="5"><strong>Buyer.</strong> Legal name and address exactly as they appear on the buyer’s own documents, plus a contact.</li>
         <li data-m="6"><strong>Item.</strong> Code and a clear description. For exports, add the HS code and country of origin.</li>
-        <li data-m="7"><strong>Quantity and unit.</strong> Pieces, boxes or kilos: say which.</li>
-        <li data-m="8"><strong>Unit price and currency.</strong> Keep to one currency per document.</li>
-        <li data-m="9"><strong>Total.</strong> Show discount, tax and grand total on separate lines.</li>
-        <li data-m="10"><strong>Delivery.</strong> Lead time and Incoterms rule, with the place and the edition: FCA Istanbul, Incoterms 2020.</li>
-        <li data-m="11"><strong>Payment terms.</strong> The deposit, and when the balance is due.</li>
+        <li data-m="7"><strong>Quantity and unit.</strong> Pieces, boxes or kilos? Say which.</li>
+        <li data-m="8"><strong>Unit price and currency.</strong> USD, EUR or GBP, but never two in the same document.</li>
+        <li data-m="9"><strong>Total.</strong> Put discount and tax on their own lines, with the grand total at the bottom.</li>
+        <li data-m="10"><strong>Delivery.</strong> Lead time and the Incoterms rule. Include the place and the edition, for example FCA Istanbul, Incoterms 2020.</li>
+        <li data-m="11"><strong>Payment terms.</strong> How much is the deposit, and when is the rest due?</li>
         <li data-m="12"><strong>Bank details.</strong> Bank, account holder, IBAN or account number, SWIFT code.</li>
       </ol>
     </section>
@@ -520,12 +537,12 @@
   <section>
     <h2>How to write a proforma invoice</h2>
     <ol class="g-adim">
-      <li><strong>Pin down the order.</strong> If the product code, quantity or delivery date is missing, ask first.</li>
-      <li><strong>Check stock and your price list.</strong> Look up this customer’s price, discount and box quantity.</li>
-      <li><strong>Fill in the form.</strong> In the Excel template you type the quantity and unit price, and formulas work out the amounts and the total.</li>
-      <li><strong>Read it once more.</strong> Are the currency, total, payment terms and buyer’s legal name right?</li>
+      <li><strong>Pin down the order.</strong> If the product code, quantity or delivery date is missing, don’t guess. Ask.</li>
+      <li><strong>Check stock and your price list.</strong> This customer may have their own price or discount. Check the box quantity while you are there.</li>
+      <li><strong>Fill in the form.</strong> In our Excel template you type the quantity and unit price, and it works out the amounts and the total.</li>
+      <li><strong>Read it again before you send it.</strong> Look hardest at the currency, the total, the payment terms and the buyer’s legal name.</li>
       <li><strong>Send it as a PDF.</strong> Anyone can change a figure in an Excel or Word file.</li>
-      <li><strong>Get the approval in writing.</strong> Then open the order, and issue the commercial invoice when the sale goes ahead.</li>
+      <li><strong>Get the approval in writing.</strong> Open the order after that, and issue the commercial invoice when the sale goes ahead.</li>
     </ol>
   </section>
 
@@ -538,7 +555,7 @@
           <tr><th scope="row">When</th><td>While you discuss the price</td><td>Before the sale, once the terms are clear</td><td>When the sale goes ahead</td></tr>
           <tr><th scope="row">What it says</th><td>This is what it would cost</td><td>This is exactly what you would buy, and how</td><td>This is what was sold and what is owed</td></tr>
           <tr><th scope="row">Bookkeeping</th><td>Not booked</td><td>Not booked as a sale</td><td>Booked as a sale</td></tr>
-          <tr><th scope="row">Customs</th><td>Not used</td><td>Mostly for the buyer’s licence, bank and inspection paperwork</td><td>One of the main documents used to work out duties</td></tr>
+          <tr><th scope="row">Customs</th><td>Not used</td><td>Mostly for the buyer’s license, bank and inspection paperwork</td><td>One of the main documents used to work out duties</td></tr>
         </tbody>
       </table>
     </div>
@@ -548,17 +565,17 @@
   <section>
     <h2>Common mistakes</h2>
     <ul>
-      <li><strong>No validity date.</strong> An order arrives months later at the old price.</li>
-      <li><strong>Typing over an old file.</strong> The last customer’s name, discount or payment terms stay in it.</li>
-      <li><strong>Ignoring the box quantity.</strong> You quote 60 pieces of something packed in 72s, and the shipment has to be redone.</li>
-      <li><strong>Writing “FOB” without a place.</strong> Nobody can tell where cost and risk change hands.</li>
-      <li><strong>Changing bank details by email.</strong> This is where payment fraud happens. If your account changes, phone the customer as well.</li>
+      <li>There is no validity date. Months later an order arrives at the old price, and you have to explain why it changed.</li>
+      <li>Someone types over an old file and the last customer’s discount stays in it. Or worse, their name.</li>
+      <li>You quote 60 pieces of something packed in 72s. The warehouse notices, and the paperwork starts again.</li>
+      <li>It says “FOB” but not where. Nobody can tell at what point cost and risk pass to the buyer.</li>
+      <li>A change of bank account goes out by email only. Payment fraud works the same way, so if your account changes, phone the customer.</li>
     </ul>
   </section>
 
   <section class="g-urun">
     <h2>Filling in the same form for every order?</h2>
-    <p>For a few proformas a month, the template is enough. If orders arrive by email or Excel every day, you can hand the work to a system: AI reads the order, checks your stock and price list, and prepares the proforma and the packing list. You review and approve. No document goes out until you do.</p>
+    <p>If you send a few proformas a month, this template is all you need. If orders come in by email or Excel every day, you can hand that work to a system: AI reads the order, checks your stock and price list, and prepares the proforma and the packing list. You still have the last word, and no document goes out until you approve it.</p>
     <div class="g-btns">
       <a class="btn g-ana" href="https://demo.astra-meta.com/?lang=en#masa" target="_blank" rel="noopener">Try the demo</a>
       <a class="btn btn-ghost" href="/hizmetler/#proforma">See proforma automation</a>

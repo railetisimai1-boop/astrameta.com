@@ -914,6 +914,7 @@
     <div class="svc-foot rv">
       <p class="svc-you"><i aria-hidden="true">✓</i><span data-i18n="ai.you">Sen onaylamadan sitende hiçbir şey değişmez.</span></p>
       <a class="btn btn-primary" href="/tr/#isinden-bahset"><span data-i18n="ai.cta">Sitene bakalım</span><span class="arr">→</span></a>
+      <p class="pf-guide"><a href="/tr/ai-seo/" data-i18n="ai.more">AI SEO nasıl çalışıyor, ayrıntısı burada</a></p>
     </div>
   </div>
 </section>
@@ -1102,7 +1103,7 @@ const I18N={
     "ai.r4":"Aylık ölçüm: kaç kişi geldi, kaçı ulaştı","ai.n4":"Google · yapay zekâ · eksikler",
     "ai.proof":"Kurup yönettiğimiz bir sitede 6 Ekim ile 3 Kasım 2026 arasında ölçtük.",
     "ai.pa":"Yapay zekâ sohbetleri (neredeyse tamamı ChatGPT)","ai.v":"ziyaret","ai.c":"WhatsApp tıklaması",
-    "ai.you":"Sen onaylamadan sitende hiçbir şey değişmez.","ai.cta":"Sitene bakalım",
+    "ai.you":"Sen onaylamadan sitende hiçbir şey değişmez.","ai.cta":"Sitene bakalım","ai.more":"AI SEO nasıl çalışıyor, ayrıntısı burada",
     "sv.i5":"Fatura ve banka kaydı düzenleme · restoran ve kafe",
     "kd.num":"05 · Fatura ve banka kaydı",
     "kd.tag":"Fatura · banka ekstresi · her şube",
@@ -1246,7 +1247,7 @@ const I18N={
     "ai.r4":"Every month: who came, who reached out","ai.n4":"Google · AI · content gaps",
     "ai.proof":"Measured on a site we built and run, 6 October to 3 November 2026.",
     "ai.pa":"AI chats (almost all ChatGPT)","ai.v":"visits","ai.c":"WhatsApp clicks",
-    "ai.you":"Nothing on your site changes until you approve it.","ai.cta":"Let's review your site",
+    "ai.you":"Nothing on your site changes until you approve it.","ai.cta":"Let's review your site","ai.more":"How our AI SEO service works",
     "sv.i5":"Invoice and bank check · restaurants and cafés",
     "kd.num":"05 · Invoice and bank check",
     "kd.tag":"Invoices · bank statements · every location",
@@ -1325,7 +1326,7 @@ function observeAll(){ $$('.rv,.split,.ch-head').forEach(el=>{ if(!el.classList.
 
 /* Türkçe sayfaların kendi adresi var (/tr/...). Dil düğmesi öteki dilin adresine gider (adres hreflang etiketinden);
    bu adres Türkçe gösterilirken iç bağlantılar da Türkçe adreslere döner. tr/ klasörünü seo_uygula.mjs üretir. */
-const TR_YOL={"/":"/tr/","/hizmetler/":"/tr/hizmetler/","/ai-automation/":"/tr/ai-otomasyon/","/proforma-invoice/":"/tr/proforma-fatura/"};
+const TR_YOL={"/":"/tr/","/hizmetler/":"/tr/hizmetler/","/ai-automation/":"/tr/ai-otomasyon/","/ai-seo/":"/tr/ai-seo/","/proforma-invoice/":"/tr/proforma-fatura/"};
 function dilLinkleri(lang){
   $$('a[href^="/"]').forEach(a=>{
     const en=a.dataset.enHref||(a.dataset.enHref=a.getAttribute('href')),i=en.indexOf('#'),yol=i<0?en:en.slice(0,i);

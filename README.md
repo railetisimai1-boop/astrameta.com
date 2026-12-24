@@ -24,6 +24,8 @@ sistemi: organik web sitesi + Google/Meta reklam + yapay zekâ mail) → 03 Fark
 - `tr/` — Türkçe sayfalar (2026-12-24): `/tr/`, `/tr/hizmetler/`, `/tr/ai-otomasyon/`. ÜRETİLİR, elle düzenlenmez: İngilizce sayfadaki
   HTML ve `I18N` sözlüğü düzenlenir, sonra depo dışındaki `ASTRA-META/seo/araclar/seo_uygula.mjs` koşar (başlık, açıklama, hreflang, şema ve
   `sitemap.xml` de oradan yazılır). Dil düğmesi öteki dilin adresine gider.
+- `ai-seo/` ve `tr/ai-seo/` — AI SEO hizmet sayfası (2026-12-24). ÜRETİLİR: metin `ASTRA-META/seo/icerik/aiseo.*.html`. Hizmetler'deki `#ai-seo` bölümünden bağlanır;
+  ölçüm rakamları (104/12, 109/5) iki yerde de var, biri değişirse öteki de değişir.
 - `proforma-invoice/` ve `tr/proforma-fatura/` — proforma rehberi (2026-12-24), 4 indirilebilir dosyayla (Excel ve Word, TR ve EN). ÜRETİLİR:
   metin `ASTRA-META/seo/icerik/proforma.*.html`, Excel ve Word `ASTRA-META/seo/araclar/sablon_uret.py`; sayfayı yine `seo_uygula.mjs` kurar.
 - `google9a1aec62b0fa20f1.html` — Google Search Console sahiplik dosyası, SİLİNMEZ (silinirse erişim düşer)

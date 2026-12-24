@@ -958,7 +958,7 @@ function observeAll(){ $$('.rv,.split,.ch-head').forEach(el=>{ if(!el.classList.
 let currentLang='en';
 /* Türkçe sayfaların kendi adresi var (/tr/...). Dil düğmesi öteki dilin adresine gider (adres hreflang etiketinden);
    bu adres Türkçe gösterilirken iç bağlantılar da Türkçe adreslere döner. tr/ klasörünü seo_uygula.mjs üretir. */
-const TR_YOL={"/":"/tr/","/hizmetler/":"/tr/hizmetler/","/ai-automation/":"/tr/ai-otomasyon/","/proforma-invoice/":"/tr/proforma-fatura/"};
+const TR_YOL={"/":"/tr/","/hizmetler/":"/tr/hizmetler/","/ai-automation/":"/tr/ai-otomasyon/","/ai-seo/":"/tr/ai-seo/","/proforma-invoice/":"/tr/proforma-fatura/"};
 function dilLinkleri(lang){
   $$('a[href^="/"]').forEach(a=>{
     const en=a.dataset.enHref||(a.dataset.enHref=a.getAttribute('href')),i=en.indexOf('#'),yol=i<0?en:en.slice(0,i);

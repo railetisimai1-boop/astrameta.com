@@ -21,6 +21,10 @@ sistemi: organik web sitesi + Google/Meta reklam + yapay zekâ mail) → 03 Fark
   02 rutin otomasyonu ("bir talep geldiğinde" akışı + adım adım teklif rutini örneği), 03 mağaza otomasyonu (AI Otomasyon sayfasına bağlanır), 04 AI SEO Agent (`#ai-seo`: ChatGPT, Gemini, Claude önersin diye site düzenleme; rakamlar gerçek ölçüm, müşteri adı yazılmaz, garanti verilmez). 05 fatura ve banka kaydı düzenleme (`#kayit`, 2026-11-07: çok şubeli yeme içme; örnek tablo kurgusal veri ve "sample" diye işaretli, indirilebilir Excel `hizmetler/Astra-Meta-Sample-Invoices-and-Bank-2026-11-04.xlsx`; hizmet olarak anlatılır, kurulu ürün iması yok). Nav, footer, dil ve `makePipe` ana sayfadan kopyadır.
 - `ai-automation/index.html` — AI Otomasyon sayfası (Amazon + Shopify şeritleri, 2026-10-13'te ana sayfadan taşındı).
   Nav, footer, dil sistemi ve `makePipe` ana sayfadan kopyadır; ana sayfada değişirse burada da değiştir.
+- `tr/` — Türkçe sayfalar (2026-12-24): `/tr/`, `/tr/hizmetler/`, `/tr/ai-otomasyon/`. ÜRETİLİR, elle düzenlenmez: İngilizce sayfadaki
+  HTML ve `I18N` sözlüğü düzenlenir, sonra depo dışındaki `ASTRA-META/seo/araclar/seo_uygula.mjs` koşar (başlık, açıklama, hreflang, şema ve
+  `sitemap.xml` de oradan yazılır). Dil düğmesi öteki dilin adresine gider.
+- `nginx.conf` — www ve `index.html` yönlendirmeleri, 404 sayfası; Dockerfile kurulumda `nginx -t` ile sınar. `404.html` — bulunamayan sayfa
 - `uk/` — eski UK landing page 2026-10-13'te kaldırıldı, `uk/index.html` sadece ana sayfaya yönlendirir
 - `pay/` — ayrı ödeme servisi (Coolify'da ayrı app)
 - demo.astra-meta.com bu depoda DEĞİL: VPS'te ayrı konteyner (`proforma-demo`). Eski yol astra-meta.com/proforma-demo/ Traefik'te oraya yönlenir. Kaynak Mac'te `ASTRA-META/proforma-otomasyonu/demo`, yayın `./deploy.sh`.

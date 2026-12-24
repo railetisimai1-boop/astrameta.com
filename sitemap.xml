@@ -1,9 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://astra-meta.com/</loc></url>
-  <url><loc>https://astra-meta.com/hizmetler/</loc></url>
-  <url><loc>https://astra-meta.com/ai-automation/</loc></url>
-  <url><loc>https://astra-meta.com/privacy.html</loc></url>
-  <url><loc>https://astra-meta.com/terms.html</loc></url>
-  <url><loc>https://astra-meta.com/refund.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://astra-meta.com/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astra-meta.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://astra-meta.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astra-meta.com/"/>
+  </url>
+  <url>
+    <loc>https://astra-meta.com/tr/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astra-meta.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://astra-meta.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astra-meta.com/"/>
+  </url>
+  <url>
+    <loc>https://astra-meta.com/hizmetler/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astra-meta.com/hizmetler/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://astra-meta.com/tr/hizmetler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astra-meta.com/hizmetler/"/>
+  </url>
+  <url>
+    <loc>https://astra-meta.com/tr/hizmetler/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astra-meta.com/hizmetler/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://astra-meta.com/tr/hizmetler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astra-meta.com/hizmetler/"/>
+  </url>
+  <url>
+    <loc>https://astra-meta.com/ai-automation/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astra-meta.com/ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://astra-meta.com/tr/ai-otomasyon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astra-meta.com/ai-automation/"/>
+  </url>
+  <url>
+    <loc>https://astra-meta.com/tr/ai-otomasyon/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astra-meta.com/ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://astra-meta.com/tr/ai-otomasyon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astra-meta.com/ai-automation/"/>
+  </url>
+  <url>
+    <loc>https://astra-meta.com/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://astra-meta.com/terms.html</loc>
+  </url>
+  <url>
+    <loc>https://astra-meta.com/refund.html</loc>
+  </url>
 </urlset>
